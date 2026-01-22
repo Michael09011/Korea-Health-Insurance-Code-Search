@@ -1,0 +1,746 @@
+{
+  "diseases": [
+    {
+      "code": "J00",
+      "name": "급성 비염(코감기)",
+      "engName": "Acute Nasopharyngitis",
+      "category": "호흡기질환",
+      "description": "바이러스성 감기"
+    },
+    {
+      "code": "J01",
+      "name": "급성 부비동염",
+      "engName": "Acute Sinusitis",
+      "category": "호흡기질환",
+      "description": "부비동 감염"
+    },
+    {
+      "code": "J02",
+      "name": "급성 인두염",
+      "engName": "Acute Pharyngitis",
+      "category": "호흡기질환",
+      "description": "목의 염증"
+    },
+    {
+      "code": "J03",
+      "name": "급성 편도염",
+      "engName": "Acute Tonsillitis",
+      "category": "호흡기질환",
+      "description": "편도선 감염"
+    },
+    {
+      "code": "J04",
+      "name": "급성 후두염",
+      "engName": "Acute Laryngitis",
+      "category": "호흡기질환",
+      "description": "성대의 염증"
+    },
+    {
+      "code": "J05",
+      "name": "크룹",
+      "engName": "Croup",
+      "category": "호흡기질환",
+      "description": "아이들 기침 질환"
+    },
+    {
+      "code": "J06",
+      "name": "급성 상기도 감염",
+      "engName": "Acute Upper Respiratory Infection",
+      "category": "호흡기질환",
+      "description": "상기도 감염"
+    },
+    {
+      "code": "J09",
+      "name": "인플루엔자",
+      "engName": "Influenza",
+      "category": "호흡기질환",
+      "description": "독감"
+    },
+    {
+      "code": "J18",
+      "name": "폐렴",
+      "engName": "Pneumonia",
+      "category": "호흡기질환",
+      "description": "폐 감염"
+    },
+    {
+      "code": "J20",
+      "name": "급성 기관지염",
+      "engName": "Acute Bronchitis",
+      "category": "호흡기질환",
+      "description": "기관지 염증"
+    },
+    {
+      "code": "J30",
+      "name": "알레르기성 비염",
+      "engName": "Allergic Rhinitis",
+      "category": "호흡기질환",
+      "description": "알레르기 콧물"
+    },
+    {
+      "code": "J44",
+      "name": "만성폐쇄성폐질환",
+      "engName": "Chronic Obstructive Pulmonary Disease",
+      "category": "호흡기질환",
+      "description": "COPD"
+    },
+    {
+      "code": "J45",
+      "name": "천식",
+      "engName": "Asthma",
+      "category": "호흡기질환",
+      "description": "호흡곤란"
+    },
+    {
+      "code": "I10",
+      "name": "필수(원발성)고혈압",
+      "engName": "Essential Hypertension",
+      "category": "순환계질환",
+      "description": "혈압 상승"
+    },
+    {
+      "code": "I11",
+      "name": "고혈압성 심질환",
+      "engName": "Hypertensive Heart Disease",
+      "category": "순환계질환",
+      "description": "고혈압으로 인한 심장질환"
+    },
+    {
+      "code": "I12",
+      "name": "고혈압성 만성 신장질환",
+      "engName": "Hypertensive Chronic Kidney Disease",
+      "category": "순환계질환",
+      "description": "고혈압으로 인한 신장질환"
+    },
+    {
+      "code": "I13",
+      "name": "고혈압성 심장 및 신장질환",
+      "engName": "Hypertensive Heart and Chronic Kidney Disease",
+      "category": "순환계질환",
+      "description": "복합 고혈압질환"
+    },
+    {
+      "code": "I21",
+      "name": "급성 심근경색증",
+      "engName": "Acute Myocardial Infarction",
+      "category": "순환계질환",
+      "description": "심장 마비"
+    },
+    {
+      "code": "I22",
+      "name": "재발성 심근경색증",
+      "engName": "Reinfarction of Myocardium",
+      "category": "순환계질환",
+      "description": "반복적 심근경색"
+    },
+    {
+      "code": "I23",
+      "name": "급성심근경색증 합병증",
+      "engName": "Certain Current Complications Following Acute Myocardial Infarction",
+      "category": "순환계질환",
+      "description": "심근경색 합병증"
+    },
+    {
+      "code": "I24",
+      "name": "심근경색증 후 상태",
+      "engName": "Certain Sequelae of Acute Myocardial Infarction",
+      "category": "순환계질환",
+      "description": "심근경색 후유증"
+    },
+    {
+      "code": "I25",
+      "name": "만성 허혈성 심장질환",
+      "engName": "Chronic Ischemic Heart Disease",
+      "category": "순환계질환",
+      "description": "협심증"
+    },
+    {
+      "code": "I30",
+      "name": "급성 심낭염",
+      "engName": "Acute Pericarditis",
+      "category": "순환계질환",
+      "description": "심낭 염증"
+    },
+    {
+      "code": "I31",
+      "name": "만성 심낭질환",
+      "engName": "Chronic Pericarditis",
+      "category": "순환계질환",
+      "description": "만성 심낭질환"
+    },
+    {
+      "code": "I40",
+      "name": "급성 심근염",
+      "engName": "Acute Myocarditis",
+      "category": "순환계질환",
+      "description": "심근 염증"
+    },
+    {
+      "code": "I41",
+      "name": "심근염 (다른 질환 분류)",
+      "engName": "Myocarditis in Diseases Classified Elsewhere",
+      "category": "순환계질환",
+      "description": "다른질환으로인한심근염"
+    },
+    {
+      "code": "I50",
+      "name": "심부전",
+      "engName": "Heart Failure",
+      "category": "순환계질환",
+      "description": "심장 기능 부전"
+    },
+    {
+      "code": "I60",
+      "name": "거미막 하 출혈",
+      "engName": "Subarachnoid Hemorrhage",
+      "category": "신경계질환",
+      "description": "뇌출혈"
+    },
+    {
+      "code": "I61",
+      "name": "뇌내 출혈",
+      "engName": "Intracerebral Hemorrhage",
+      "category": "신경계질환",
+      "description": "뇌 출혈"
+    },
+    {
+      "code": "I63",
+      "name": "뇌경색",
+      "engName": "Cerebral Infarction",
+      "category": "신경계질환",
+      "description": "중풍"
+    },
+    {
+      "code": "I64",
+      "name": "뇌졸중",
+      "engName": "Stroke Not Specified as Hemorrhage or Infarction",
+      "category": "신경계질환",
+      "description": "뇌졸중"
+    },
+    {
+      "code": "I70",
+      "name": "동맥경화",
+      "engName": "Atherosclerosis",
+      "category": "순환계질환",
+      "description": "혈관 경화"
+    },
+    {
+      "code": "I71",
+      "name": "대동맥류 및 대동맥 박리",
+      "engName": "Aortic Aneurysm and Dissection",
+      "category": "순환계질환",
+      "description": "대동맥 질환"
+    },
+    {
+      "code": "I80",
+      "name": "정맥염",
+      "engName": "Phlebitis and Thrombophlebitis",
+      "category": "순환계질환",
+      "description": "정맥 염증"
+    },
+    {
+      "code": "I82",
+      "name": "정맥 혈전증",
+      "engName": "Venous Embolism and Thrombosis",
+      "category": "순환계질환",
+      "description": "혈관 혈전"
+    },
+    {
+      "code": "E10",
+      "name": "인슐린 의존성 당뇨병",
+      "engName": "Type 1 Diabetes Mellitus",
+      "category": "대사질환",
+      "description": "제1형 당뇨"
+    },
+    {
+      "code": "E11",
+      "name": "인슐린 비의존성 당뇨병",
+      "engName": "Type 2 Diabetes Mellitus",
+      "category": "대사질환",
+      "description": "제2형 당뇨"
+    },
+    {
+      "code": "E12",
+      "name": "영양실조 관련 당뇨병",
+      "engName": "Malnutrition-related Diabetes Mellitus",
+      "category": "대사질환",
+      "description": "영양부족 당뇨"
+    },
+    {
+      "code": "E13",
+      "name": "기타 명시된 당뇨병",
+      "engName": "Other Specified Diabetes Mellitus",
+      "category": "대사질환",
+      "description": "기타 당뇨병"
+    },
+    {
+      "code": "E14",
+      "name": "상세불명의 당뇨병",
+      "engName": "Unspecified Diabetes Mellitus",
+      "category": "대사질환",
+      "description": "상세불명 당뇨"
+    },
+    {
+      "code": "E15",
+      "name": "비당뇨성 저혈당증",
+      "engName": "Nondiabetic Hypoglycemia",
+      "category": "대사질환",
+      "description": "저혈당"
+    },
+    {
+      "code": "E20",
+      "name": "부갑상선기능저하증",
+      "engName": "Hypoparathyroidism",
+      "category": "대사질환",
+      "description": "부갑상선 기능 저하"
+    },
+    {
+      "code": "E21",
+      "name": "부갑상선기능항진증",
+      "engName": "Hyperparathyroidism",
+      "category": "대사질환",
+      "description": "부갑상선 기능 항진"
+    },
+    {
+      "code": "E23",
+      "name": "뇌하수체 기능 이상",
+      "engName": "Unspecified Hypopituitarism",
+      "category": "대사질환",
+      "description": "뇌하수체 질환"
+    },
+    {
+      "code": "E24",
+      "name": "쿠싱 증후군",
+      "engName": "Cushing Syndrome",
+      "category": "대사질환",
+      "description": "쿠싱 증후군"
+    },
+    {
+      "code": "E25",
+      "name": "부신 생식기 증후군",
+      "engName": "Adrenogenital Disorder",
+      "category": "대사질환",
+      "description": "부신 기능 이상"
+    },
+    {
+      "code": "E28",
+      "name": "난소 기능 이상",
+      "engName": "Ovarian Dysfunction",
+      "category": "대사질환",
+      "description": "난소 질환"
+    },
+    {
+      "code": "E29",
+      "name": "고환 기능 이상",
+      "engName": "Testicular Dysfunction",
+      "category": "대사질환",
+      "description": "고환 질환"
+    },
+    {
+      "code": "E30",
+      "name": "초경 전 질환",
+      "engName": "Disorder of Puberty, Not Elsewhere Classified",
+      "category": "대사질환",
+      "description": "사춘기 질환"
+    },
+    {
+      "code": "E65",
+      "name": "비만",
+      "engName": "Obesity",
+      "category": "대사질환",
+      "description": "체중 과다"
+    },
+    {
+      "code": "E66",
+      "name": "비만",
+      "engName": "Obesity",
+      "category": "대사질환",
+      "description": "병적 비만"
+    },
+    {
+      "code": "E78",
+      "name": "이상지질혈증",
+      "engName": "Disorders of Lipoprotein Metabolism and Other Lipidemias",
+      "category": "대사질환",
+      "description": "콜레스테롤 이상"
+    },
+    {
+      "code": "M79.3",
+      "name": "근육병증",
+      "engName": "Myopathy",
+      "category": "근골격질환",
+      "description": "근육 질환"
+    },
+    {
+      "code": "M54",
+      "name": "등통증",
+      "engName": "Dorsalgia",
+      "category": "근골격질환",
+      "description": "척추 통증"
+    },
+    {
+      "code": "M51",
+      "name": "추간판 장애",
+      "engName": "Intervertebral Disc Disorders",
+      "category": "근골격질환",
+      "description": "허리 디스크"
+    },
+    {
+      "code": "M17",
+      "name": "일차성 골관절염",
+      "engName": "Primary Osteoarthritis",
+      "category": "근골격질환",
+      "description": "무릎 퇴행성 관절염"
+    },
+    {
+      "code": "M19",
+      "name": "기타 골관절염",
+      "engName": "Other and Unspecified Osteoarthritis",
+      "category": "근골격질환",
+      "description": "관절염"
+    },
+    {
+      "code": "M25",
+      "name": "관절 장애",
+      "engName": "Other Joint Disorder",
+      "category": "근골격질환",
+      "description": "관절 통증"
+    },
+    {
+      "code": "M70",
+      "name": "연조직 질환",
+      "engName": "Soft Tissue Disorder",
+      "category": "근골격질환",
+      "description": "근염, 건초염"
+    },
+    {
+      "code": "M79",
+      "name": "기타 근골격 질환",
+      "engName": "Other and Unspecified Soft Tissue Disorders",
+      "category": "근골격질환",
+      "description": "근육 통증"
+    },
+    {
+      "code": "K21",
+      "name": "위식도역류질환",
+      "engName": "Gastro-Esophageal Reflux Disease",
+      "category": "소화기질환",
+      "description": "GERD 역류성식도염"
+    },
+    {
+      "code": "K25",
+      "name": "위 궤양",
+      "engName": "Gastric Ulcer",
+      "category": "소화기질환",
+      "description": "위궤양"
+    },
+    {
+      "code": "K26",
+      "name": "십이지장 궤양",
+      "engName": "Duodenal Ulcer",
+      "category": "소화기질환",
+      "description": "십이지장궤양"
+    },
+    {
+      "code": "K27",
+      "name": "천공된 궤양",
+      "engName": "Peptic Ulcer, Site Unspecified",
+      "category": "소화기질환",
+      "description": "궤양 천공"
+    },
+    {
+      "code": "K29",
+      "name": "위염 및 십이지장염",
+      "engName": "Gastritis and Duodenitis",
+      "category": "소화기질환",
+      "description": "위 염증"
+    },
+    {
+      "code": "K35",
+      "name": "급성 충수염",
+      "engName": "Acute Appendicitis",
+      "category": "소화기질환",
+      "description": "맹장염"
+    },
+    {
+      "code": "K40",
+      "name": "서혜부 탈장",
+      "engName": "Inguinal Hernia",
+      "category": "소화기질환",
+      "description": "탈장"
+    },
+    {
+      "code": "K43",
+      "name": "복벽 탈장",
+      "engName": "Ventral Hernia",
+      "category": "소화기질환",
+      "description": "배 탈장"
+    },
+    {
+      "code": "K50",
+      "name": "크론병",
+      "engName": "Crohn Disease",
+      "category": "소화기질환",
+      "description": "염증성 장질환"
+    },
+    {
+      "code": "K51",
+      "name": "궤양성 대장염",
+      "engName": "Ulcerative Colitis",
+      "category": "소화기질환",
+      "description": "장 염증"
+    },
+    {
+      "code": "K57",
+      "name": "게실병",
+      "engName": "Diverticular Disease of Intestine",
+      "category": "소화기질환",
+      "description": "장 게실"
+    },
+    {
+      "code": "K59",
+      "name": "기능성 장애",
+      "engName": "Functional Intestinal Disorder",
+      "category": "소화기질환",
+      "description": "과민성 장증후군 IBS"
+    },
+    {
+      "code": "K70",
+      "name": "알코올성 간질환",
+      "engName": "Alcoholic Liver Disease",
+      "category": "소화기질환",
+      "description": "알코올성 간염"
+    },
+    {
+      "code": "K71",
+      "name": "약물유발 간질환",
+      "engName": "Toxic Liver Disease",
+      "category": "소화기질환",
+      "description": "독성 간질환"
+    },
+    {
+      "code": "K73",
+      "name": "만성 간염",
+      "engName": "Chronic Hepatitis",
+      "category": "소화기질환",
+      "description": "만성 간염"
+    },
+    {
+      "code": "K74",
+      "name": "간 경변증",
+      "engName": "Fibrosis and Cirrhosis of Liver",
+      "category": "소화기질환",
+      "description": "간경변"
+    },
+    {
+      "code": "K75",
+      "name": "기타 염증성 간질환",
+      "engName": "Other Inflammatory Liver Disease",
+      "category": "소화기질환",
+      "description": "간 염증"
+    },
+    {
+      "code": "K80",
+      "name": "담석증",
+      "engName": "Cholelithiasis",
+      "category": "소화기질환",
+      "description": "담결석"
+    },
+    {
+      "code": "K81",
+      "name": "담낭염",
+      "engName": "Cholecystitis",
+      "category": "소화기질환",
+      "description": "담낭 염증"
+    },
+    {
+      "code": "K82",
+      "name": "담낭 질환",
+      "engName": "Other Diseases of Gallbladder",
+      "category": "소화기질환",
+      "description": "담낭 질환"
+    },
+    {
+      "code": "K83",
+      "name": "담도 질환",
+      "engName": "Other Diseases of Biliary System",
+      "category": "소화기질환",
+      "description": "담도 질환"
+    },
+    {
+      "code": "K85",
+      "name": "급성 췌장염",
+      "engName": "Acute Pancreatitis",
+      "category": "소화기질환",
+      "description": "췌장 염증"
+    },
+    {
+      "code": "K86",
+      "name": "만성 췌장염",
+      "engName": "Chronic Pancreatitis",
+      "category": "소화기질환",
+      "description": "만성 췌장염"
+    },
+    {
+      "code": "F32",
+      "name": "우울증",
+      "engName": "Depressive Episode",
+      "category": "정신질환",
+      "description": "주요 우울장애"
+    },
+    {
+      "code": "F33",
+      "name": "재발성 우울장애",
+      "engName": "Recurrent Depressive Disorder",
+      "category": "정신질환",
+      "description": "반복성 우울증"
+    },
+    {
+      "code": "F34",
+      "name": "지속성 기분장애",
+      "engName": "Persistent Mood Disorder",
+      "category": "정신질환",
+      "description": "만성 우울증"
+    },
+    {
+      "code": "F39",
+      "name": "상세불명의 기분장애",
+      "engName": "Unspecified Mood Disorder",
+      "category": "정신질환",
+      "description": "기분 장애"
+    },
+    {
+      "code": "F40",
+      "name": "공포장애",
+      "engName": "Phobic Anxiety Disorder",
+      "category": "정신질환",
+      "description": "공포증"
+    },
+    {
+      "code": "F41",
+      "name": "불안장애",
+      "engName": "Anxiety Disorder",
+      "category": "정신질환",
+      "description": "불안증"
+    },
+    {
+      "code": "F42",
+      "name": "강박장애",
+      "engName": "Obsessive-Compulsive Disorder",
+      "category": "정신질환",
+      "description": "OCD"
+    },
+    {
+      "code": "F43",
+      "name": "적응장애",
+      "engName": "Reaction to Severe Stress",
+      "category": "정신질환",
+      "description": "스트레스 장애"
+    },
+    {
+      "code": "F45",
+      "name": "신체형 장애",
+      "engName": "Somatoform Disorder",
+      "category": "정신질환",
+      "description": "심인성 질환"
+    },
+    {
+      "code": "F48",
+      "name": "기타 신경증",
+      "engName": "Other Neurotic Disorder",
+      "category": "정신질환",
+      "description": "기타 신경증"
+    },
+    {
+      "code": "F50",
+      "name": "섭식장애",
+      "engName": "Eating Disorder",
+      "category": "정신질환",
+      "description": "거식증, 폭식증"
+    },
+    {
+      "code": "F51",
+      "name": "수면장애",
+      "engName": "Sleep Disorder",
+      "category": "정신질환",
+      "description": "불면증"
+    },
+    {
+      "code": "N18",
+      "name": "만성 신장질환",
+      "engName": "Chronic Kidney Disease",
+      "category": "비뇨기질환",
+      "description": "신부전"
+    },
+    {
+      "code": "N19",
+      "name": "상세불명의 신장질환",
+      "engName": "Unspecified Kidney Failure",
+      "category": "비뇨기질환",
+      "description": "신장 질환"
+    },
+    {
+      "code": "N20",
+      "name": "신장 및 요관결석",
+      "engName": "Calculus of Kidney and Ureter",
+      "category": "비뇨기질환",
+      "description": "신결석"
+    },
+    {
+      "code": "N21",
+      "name": "낮은 요로결석",
+      "engName": "Calculus of Lower Urinary Tract",
+      "category": "비뇨기질환",
+      "description": "요석"
+    },
+    {
+      "code": "N39",
+      "name": "비뇨기 증상",
+      "engName": "Other Disorders of Urinary System",
+      "category": "비뇨기질환",
+      "description": "배뇨곤란"
+    },
+    {
+      "code": "N40",
+      "name": "전립선 비대증",
+      "engName": "Benign Prostatic Hyperplasia",
+      "category": "비뇨기질환",
+      "description": "전립선 비대"
+    },
+    {
+      "code": "C34",
+      "name": "기관지 및 폐의 악성신생물",
+      "engName": "Malignant Neoplasm of Bronchus and Lung",
+      "category": "악성신생물",
+      "description": "폐암"
+    },
+    {
+      "code": "C50",
+      "name": "유방의 악성신생물",
+      "engName": "Malignant Neoplasm of Breast",
+      "category": "악성신생물",
+      "description": "유방암"
+    },
+    {
+      "code": "C61",
+      "name": "전립선의 악성신생물",
+      "engName": "Malignant Neoplasm of Prostate",
+      "category": "악성신생물",
+      "description": "전립선암"
+    },
+    {
+      "code": "C18",
+      "name": "결장의 악성신생물",
+      "engName": "Malignant Neoplasm of Colon",
+      "category": "악성신생물",
+      "description": "대장암"
+    },
+    {
+      "code": "C25",
+      "name": "췌장의 악성신생물",
+      "engName": "Malignant Neoplasm of Pancreas",
+      "category": "악성신생물",
+      "description": "췌장암"
+    }
+  ]
+}

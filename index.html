@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Insurance Code Search - 건강보험 코드 검색</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo-section">
+                <img src="logo.svg" alt="로고" class="logo">
+                <h1>Health Insurance Code Search</h1>
+            </div>
+            <p class="subtitle">수가코드 · 질병코드 검색 | Medical Procedure & Disease Codes</p>
+        </header>
+
+        <main>
+            <div class="search-section">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="procedure">수가코드</button>
+                    <button class="tab-btn" data-tab="disease">질병코드</button>
+                </div>
+
+                <!-- 수가코드 검색 -->
+                <div id="procedure" class="tab-content active">
+                    <div class="search-box">
+                        <input 
+                            type="text" 
+                            id="procedureSearch" 
+                            placeholder="수가코드 또는 의료행위명 검색 (예: KK010, 주사)"
+                            autocomplete="off"
+                        >
+                        <button onclick="searchProcedure()">검색</button>
+                    </div>
+                    <div class="filter-box">
+                        <label for="costMin">비용범위:</label>
+                        <input type="number" id="costMin" placeholder="최소" min="0" step="1000">
+                        <span>~</span>
+                        <input type="number" id="costMax" placeholder="최대" min="0" step="1000">
+                        <button onclick="applyProcedureFilter()">필터</button>
+                        <button onclick="resetProcedureFilter()" class="btn-reset">초기화</button>
+                    </div>
+                    <div id="procedureResults" class="results"></div>
+                </div>
+
+                <!-- 질병코드 검색 -->
+                <div id="disease" class="tab-content">
+                    <div class="search-box">
+                        <input 
+                            type="text" 
+                            id="diseaseSearch" 
+                            placeholder="질병코드 또는 질병명 검색 (예: J00, 감기)"
+                            autocomplete="off"
+                        >
+                        <button onclick="searchDisease()">검색</button>
+                    </div>
+                    <div id="diseaseResults" class="results"></div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>건강보험 코드 검색 시스템 v1.0 | 정보 제공용</p>
+        </footer>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

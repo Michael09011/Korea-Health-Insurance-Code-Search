@@ -1,0 +1,431 @@
+{
+  "procedures": [
+    {
+      "code": "99001",
+      "name": "집중 외래 진찰료 1",
+      "category": "진찰료",
+      "description": "초진 시 30분 이상 상담"
+    },
+    {
+      "code": "99002",
+      "name": "집중 외래 진찰료 2",
+      "category": "진찰료",
+      "description": "재진 시 20분 이상 상담"
+    },
+    {
+      "code": "99003",
+      "name": "일반 외래 진찰료",
+      "category": "진찰료",
+      "description": "일반 외래 진찰"
+    },
+    {
+      "code": "99004",
+      "name": "응급 진찰료",
+      "category": "진찰료",
+      "description": "응급실 진찰"
+    },
+    {
+      "code": "99005",
+      "name": "입원 진찰료",
+      "category": "진찰료",
+      "description": "입원 환자 진찰"
+    },
+    {
+      "code": "99201",
+      "name": "일반 초음파검사",
+      "category": "초음파 검사",
+      "description": "부위별 초음파 검사"
+    },
+    {
+      "code": "99202",
+      "name": "심장 초음파",
+      "category": "초음파 검사",
+      "description": "심장 기능 초음파"
+    },
+    {
+      "code": "99203",
+      "name": "혈관 초음파",
+      "category": "초음파 검사",
+      "description": "혈관 도플러 초음파"
+    },
+    {
+      "code": "99204",
+      "name": "흉부 단순촬영",
+      "category": "X-ray 검사",
+      "description": "가슴 부위 X선 촬영"
+    },
+    {
+      "code": "99205",
+      "name": "복부 단순촬영",
+      "category": "X-ray 검사",
+      "description": "복부 부위 X선 촬영"
+    },
+    {
+      "code": "99206",
+      "name": "요추 단순촬영",
+      "category": "X-ray 검사",
+      "description": "척추 X선 촬영"
+    },
+    {
+      "code": "99207",
+      "name": "경추 단순촬영",
+      "category": "X-ray 검사",
+      "description": "목뼈 X선 촬영"
+    },
+    {
+      "code": "99208",
+      "name": "골반 단순촬영",
+      "category": "X-ray 검사",
+      "description": "골반 부위 X선"
+    },
+    {
+      "code": "99209",
+      "name": "혈액검사-기본",
+      "category": "검사료",
+      "description": "일반혈액검사 (CBC)"
+    },
+    {
+      "code": "99210",
+      "name": "혈액검사-확대",
+      "category": "검사료",
+      "description": "확대 혈액검사"
+    },
+    {
+      "code": "99211",
+      "name": "혈당검사",
+      "category": "검사료",
+      "description": "혈당 측정"
+    },
+    {
+      "code": "99212",
+      "name": "당화혈색소",
+      "category": "검사료",
+      "description": "HbA1c 검사"
+    },
+    {
+      "code": "99213",
+      "name": "지질 검사",
+      "category": "검사료",
+      "description": "콜레스테롤, 중성지방"
+    },
+    {
+      "code": "99214",
+      "name": "간기능 검사",
+      "category": "검사료",
+      "description": "AST, ALT, ALP 등"
+    },
+    {
+      "code": "99215",
+      "name": "신기능 검사",
+      "category": "검사료",
+      "description": "크레아티닌, BUN"
+    },
+    {
+      "code": "99216",
+      "name": "심전도",
+      "category": "특수검사",
+      "description": "심장 기본 검사"
+    },
+    {
+      "code": "99217",
+      "name": "운동부하 검사",
+      "category": "특수검사",
+      "description": "스트레스 테스트"
+    },
+    {
+      "code": "99218",
+      "name": "홀터 심전도",
+      "category": "특수검사",
+      "description": "24시간 심전도 모니터링"
+    },
+    {
+      "code": "99219",
+      "name": "혈압 모니터링",
+      "category": "특수검사",
+      "description": "24시간 혈압 측정"
+    },
+    {
+      "code": "99220",
+      "name": "폐기능 검사",
+      "category": "특수검사",
+      "description": "폐활량 측정"
+    },
+    {
+      "code": "99221",
+      "name": "상부 위내시경",
+      "category": "내시경",
+      "description": "식도, 위, 십이지장 검사"
+    },
+    {
+      "code": "99222",
+      "name": "대장 내시경",
+      "category": "내시경",
+      "description": "대장 검사"
+    },
+    {
+      "code": "99223",
+      "name": "기관지 내시경",
+      "category": "내시경",
+      "description": "기관지 검사"
+    },
+    {
+      "code": "99224",
+      "name": "정맥주사",
+      "category": "투약",
+      "description": "정맥 주입"
+    },
+    {
+      "code": "99225",
+      "name": "근육주사",
+      "category": "투약",
+      "description": "근육 주입"
+    },
+    {
+      "code": "99226",
+      "name": "피부 주사",
+      "category": "투약",
+      "description": "피부 주입"
+    },
+    {
+      "code": "99227",
+      "name": "항생제 점적",
+      "category": "투약",
+      "description": "항생제 정맥 투여"
+    },
+    {
+      "code": "99228",
+      "name": "링거액 주입",
+      "category": "투약",
+      "description": "수액 공급"
+    },
+    {
+      "code": "99229",
+      "name": "영양제 주입",
+      "category": "투약",
+      "description": "영양 수액"
+    },
+    {
+      "code": "99230",
+      "name": "처치료-소",
+      "category": "처치료",
+      "description": "간단한 처치"
+    },
+    {
+      "code": "99231",
+      "name": "처치료-중",
+      "category": "처치료",
+      "description": "중등도 처치"
+    },
+    {
+      "code": "99232",
+      "name": "처치료-대",
+      "category": "처치료",
+      "description": "복잡한 처치"
+    },
+    {
+      "code": "99233",
+      "name": "상처 봉합",
+      "category": "처치료",
+      "description": "창상 봉합"
+    },
+    {
+      "code": "99234",
+      "name": "절개 및 배농",
+      "category": "처치료",
+      "description": "농양 절개 배농"
+    },
+    {
+      "code": "99235",
+      "name": "레이저 치료",
+      "category": "특수치료",
+      "description": "레이저 시술"
+    },
+    {
+      "code": "99236",
+      "name": "초음파 치료",
+      "category": "특수치료",
+      "description": "초음파 물리치료"
+    },
+    {
+      "code": "99237",
+      "name": "전기 치료",
+      "category": "특수치료",
+      "description": "전기 물리치료"
+    },
+    {
+      "code": "KK010",
+      "name": "근육주사",
+      "category": "주사료",
+      "description": "일반적인 엉덩이 주사",
+      "cost": 1650
+    },
+    {
+      "code": "KK020",
+      "name": "정맥내 주사",
+      "category": "주사료",
+      "description": "직접 정맥에 주입",
+      "cost": 3210
+    },
+    {
+      "code": "KK052",
+      "name": "수액제 주입로 확보",
+      "category": "주사료",
+      "description": "수액(링거) 줄 연결",
+      "cost": 5370
+    },
+    {
+      "code": "M0111",
+      "name": "창상처치(단순)",
+      "category": "처치료",
+      "description": "일반 상처 소독 및 드레싱",
+      "cost": 3520
+    },
+    {
+      "code": "M0112",
+      "name": "창상처치(복잡)",
+      "category": "처치료",
+      "description": "큰 상처나 감염된 상처 소독",
+      "cost": 10670
+    },
+    {
+      "code": "M0130",
+      "name": "비위관 삽입술",
+      "category": "처치료",
+      "description": "이른바 '콧줄' 삽입",
+      "cost": 23830
+    },
+    {
+      "code": "MM011",
+      "name": "창상처치 (단순 드레싱)",
+      "category": "처치료",
+      "description": "상처 소독 등",
+      "cost": 3520
+    },
+    {
+      "code": "MM031",
+      "name": "염증성 처치",
+      "category": "처치료",
+      "description": "종기 등 처치",
+      "cost": 6480
+    },
+    {
+      "code": "QA531",
+      "name": "창상봉합술 (안면 제외, 5cm 미만)",
+      "category": "수술료",
+      "description": "상처 꿰매기",
+      "cost": 34510
+    },
+    {
+      "code": "R4411",
+      "name": "충수절제술 (맹장염 수술)",
+      "category": "수술료",
+      "description": "행위료 기준 (입원비 별도)",
+      "cost": 385400
+    },
+    {
+      "code": "QA536",
+      "name": "근층봉합술 (5cm 미만)",
+      "category": "수술료",
+      "description": "근육층까지 깊게 꿰매기",
+      "cost": 64310
+    },
+    {
+      "code": "Q0141",
+      "name": "농양절개배농술 (단순)",
+      "category": "수술료",
+      "description": "종기 등 고름 빼내기",
+      "cost": 26720
+    },
+    {
+      "code": "Q0143",
+      "name": "농양절개배농술 (심부)",
+      "category": "수술료",
+      "description": "깊은 곳의 고름 제거",
+      "cost": 81450
+    },
+    {
+      "code": "Q0151",
+      "name": "이물제거술 (피부 표면)",
+      "category": "수술료",
+      "description": "가시, 파편 등 제거",
+      "cost": 14580
+    },
+    {
+      "code": "T5021",
+      "name": "손가락 부목 (Finger Splint)",
+      "category": "부목/기부스",
+      "description": "손가락 고정",
+      "cost": 11850
+    },
+    {
+      "code": "T5041",
+      "name": "팔 부목 (Long Arm Splint)",
+      "category": "부목/기부스",
+      "description": "팔 전체 고정",
+      "cost": 28340
+    },
+    {
+      "code": "T5101",
+      "name": "다리 부목 (Long Leg Splint)",
+      "category": "부목/기부스",
+      "description": "다리 전체 고정",
+      "cost": 39640
+    },
+    {
+      "code": "T6011",
+      "name": "합성수지 기부스 (단하지)",
+      "category": "부목/기부스",
+      "description": "발목 기부스 (재료비 별도)",
+      "cost": 56210
+    },
+    {
+      "code": "U2231",
+      "name": "치석제거(스케일링) - 전체",
+      "category": "치과",
+      "description": "연 1회 보험 적용 시",
+      "cost": 17500
+    },
+    {
+      "code": "U4411",
+      "name": "보통발치 (단순 발치)",
+      "category": "치과",
+      "description": "앞니/어금니 등",
+      "cost": 13850
+    },
+    {
+      "code": "U0221",
+      "name": "치면열구전색(실란트)",
+      "category": "치과",
+      "description": "만 18세 이하, 치아당",
+      "cost": 22460
+    },
+    {
+      "code": "40010",
+      "name": "경혈침술 (일반 침)",
+      "category": "한방",
+      "description": "1부위당",
+      "cost": 9420
+    },
+    {
+      "code": "40040",
+      "name": "부항술 (건식)",
+      "category": "한방",
+      "description": "피 안 뽑는 부항",
+      "cost": 3520
+    },
+    {
+      "code": "40041",
+      "name": "부항술 (습식)",
+      "category": "한방",
+      "description": "피 뽑는 부항",
+      "cost": 6480
+    },
+    {
+      "code": "40101",
+      "name": "추나요법 (단순)",
+      "category": "한방",
+      "description": "관절 가동 등",
+      "cost": 24310
+    }
+  ]
+}

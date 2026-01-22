@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- 배경 원 -->
+  <circle cx="100" cy="100" r="95" fill="#667eea" opacity="0.2"/>
+  
+  <!-- 의료 심볼: 하트 -->
+  <path d="M100 170 C30 130 10 100 10 75 C10 55 25 40 45 40 C60 40 75 50 100 70 C125 50 140 40 155 40 C175 40 190 55 190 75 C190 100 170 130 100 170 Z" 
+        fill="#667eea" stroke="#764ba2" stroke-width="2"/>
+  
+  <!-- 검색 아이콘: 돋보기 -->
+  <circle cx="60" cy="60" r="25" fill="none" stroke="white" stroke-width="3"/>
+  <line x1="80" y1="80" x2="100" y2="100" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- 중앙 십자 (의료 심볼) -->
+  <rect x="95" y="85" width="10" height="30" fill="#764ba2"/>
+  <rect x="85" y="95" width="30" height="10" fill="#764ba2"/>
+</svg>
