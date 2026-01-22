@@ -1,4 +1,5 @@
-# Health Insurance Code Search
+# Korea Health Insurance Code Search
+<img width="1904" height="910" alt="스크린샷 2026-01-22 144617" src="https://github.com/user-attachments/assets/9174caa7-7ab5-4067-bf1f-eb3f51e2ea4c" />
 
 건강보험 수가코드와 질병코드(ICD-10)를 검색할 수 있는 웹앱입니다. 
 실제 건강보험 수가 데이터를 포함하고 있으며, 비용 범위로 검색할 수 있습니다.
@@ -47,7 +48,7 @@ c:\Workspace\health\index.html
 ```
 
 **장점**: 별도 설정 없음  
-**단점**: 로컬 파일이라 몇 가지 기능 제한 가능
+**단점**: 로컬 파일이라 몇 가지 기능 제한 가능,주요 수가만 데이터화하여 DB부족 
 
 ---
 
